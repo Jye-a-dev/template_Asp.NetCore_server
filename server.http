@@ -1,0 +1,21 @@
+@server_HostAddress = http://localhost:5217
+
+GET {{server_HostAddress}}/
+Accept: application/json
+
+###
+
+GET {{server_HostAddress}}/api/users
+Accept: application/json
+
+###
+
+POST {{server_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "fullName": "Nguyen Van A",
+  "email": "a@example.com"
+}
+
+###
